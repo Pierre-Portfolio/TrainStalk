@@ -23,5 +23,10 @@
   },
   "engines": {
     "node": ">=18"
+  },
+  "overrides": {
+    "nodemon": {
+      "minimatch": "^11.0.22"
+    }
   }
 }
