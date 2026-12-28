@@ -22,7 +22,7 @@
     "nodemon": "^3.1.14"
   },
   "engines": {
-    "node": ">=18"
+    "node": ">=22"
   },
   "overrides": {
     "nodemon": {

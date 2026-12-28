@@ -34,7 +34,7 @@ Le projet est un **site web de web sémantique** : à partir d'un trajet (gare d
 - En-têtes de sécurité avec **Helmet**, **CORS** activé
 
 ## Technologies
-- **Node.js (≥ 18) / Express** — serveur web et routes de requêtage
+- **Node.js (≥ 22) / Express** — serveur web et routes de requêtage
 - **JSON-LD** (`jsonld`) — passage du JSON des API au RDF
 - **Oxigraph** — triplestore en mémoire et moteur SPARQL
 - **OWL / Protégé / SWRL** — ontologie et règles d'inférence
@@ -50,7 +50,7 @@ git clone https://github.com/Pierre-Portfolio/TrainStalk.git
 cd TrainStalk/Site
 ```
 
-Installez **Node.js 18 ou plus récent**, puis les dépendances :
+Installez **Node.js 22 ou plus récent**, puis les dépendances :
 
 ```bash
 npm install
